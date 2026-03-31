@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelectrix</title>
+    <meta name="description" content="Soporte técnico integral en refrigeración, electrónica, seguridad CCTV y diseño web. Calidad técnica garantizada en Lechería, Venezuela.">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- Botón flotante de redes sociales con menú desplegable -->
+    <div class="fab-container" id="fab-container">
+        <button class="fab-main" id="fab-main" aria-label="Abrir menú de contacto">
+            <span class="fab-icon fab-icon-plus">+</span>
+            <span class="fab-icon fab-icon-close">×</span>
+        </button>
+        <div class="fab-menu" id="fab-menu">
+            <a href="https://www.instagram.com/intelectrix.oficial/" class="fab-item instagram-fab" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+                <span class="fab-label">Instagram</span>
+            </a>
+            <a href="https://wa.me/584120825020" class="fab-item whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+                <span class="fab-label">WhatsApp</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Header y Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="logo.png" alt="Intelectrix Logo" class="nav-logo">
+                <span class="brand-name">INTELECTRIX</span>
+            </div>
+            
+            <div class="menu-toggle" id="mobile-menu" aria-label="Menú de navegación">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Potenciamos tu <br><span class="highlight"><span class="typing-text">Tecnología</span><span class="cursor"></span></span></h1>
+            <p>Soporte técnico integral en refrigeración, electrónica y seguridad. Soluciones profesionales para tu hogar y negocio.</p>
+            <div class="hero-btns">
+                <a href="#servicios" class="btn-primary">Nuestros Servicios</a>
+                <a href="mailto:intelectrix2026@gmail.com" class="btn-secondary">Enviar Correo</a>
+            </div>
+        </div>
+        
+        <!-- Indicador de scroll -->
+        <div class="scroll-indicator">
+            <span>Desplázate</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="container">
+        <h2 class="title">¿Qué hacemos por ti?</h2>
+        
+        <div class="services-grid">
+            <article class="card service-link" onclick="window.location.href='electricidad.html'">
+                <div class="icon-wrapper">
+                    <span class="icon" aria-hidden="true">⚡</span>
+                </div>
+                <h3>Electricidad</h3>
+                <p>Soluciones seguras en baja y media tensión. Desde instalaciones residenciales hasta sistemas de potencia industrial, garantizamos operatividad total y cumplimiento normativo en cada proyecto.</p>
+                <span class="service-cta">Ver más detalles →</span>
+            </article>
+
+            <article class="card service-link" onclick="window.location.href='electronica.html'">
+                <div class="icon-wrapper">
+                    <span class="icon" aria-hidden="true">📟</span>
+                </div>
+                <h3>Electrónica</h3>
+                <p>Desde la reparación y diagnóstico profundo de equipos hasta la creación de prototipos desde cero. Optimizamos tus procesos con instalaciones profesionales para que tu tecnología nunca se detenga.</p>
+                <span class="service-cta">Ver más detalles →</span>
+            </article>
+
+            <article class="card service-link" onclick="window.location.href='informatica.html'">
+                <div class="icon-wrapper">
+                    <span class="icon" aria-hidden="true">🌐</span>
+                </div>
+                <h3>Informática</h3>
+                <p>Creamos soluciones digitales a medida que dan vida a tu negocio. Desde aplicaciones móviles y web hasta plataformas de gestión, transformamos tus datos en herramientas eficientes y fáciles de usar.</p>
+                <span class="service-cta">Ver más detalles →</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="footer-info">
+            <p><strong>📍 Ubicación:</strong> Lechería, Venezuela</p>
+            <p><strong>📞 Teléfono:</strong> <a href="tel:+584120825020" style="color: inherit; text-decoration: none;">0412-0825020</a></p>
+            <p><strong>✉️ Email:</strong> <a href="mailto:intelectrix2026@gmail.com" style="color: inherit; text-decoration: none;">intelectrix2026@gmail.com</a></p>
+        </div>
+        <p class="copy">&copy; 2026 Intelectrix. Calidad técnica garantizada.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- JavaScript para el FAB Menu -->
+    <script>
+        // FAB Menu Toggle
+        const fabMain = document.getElementById('fab-main');
+        const fabMenu = document.getElementById('fab-menu');
+        const fabContainer = document.getElementById('fab-container');
+
+        // Crear backdrop dinámicamente
+        const backdrop = document.createElement('div');
+        backdrop.className = 'fab-backdrop';
+        document.body.appendChild(backdrop);
+
+        function toggleFabMenu() {
+            const isActive = fabMain.classList.toggle('active');
+            fabMenu.classList.toggle('active');
+            backdrop.classList.toggle('active');
+
+            // A11y: Actualizar aria-expanded
+            fabMain.setAttribute('aria-expanded', isActive);
+
+            // Si se abre, agregar evento de cierre al backdrop
+            if (isActive) {
+                backdrop.addEventListener('click', closeFabMenu);
+                document.addEventListener('keydown', handleEscapeKey);
+            } else {
+                backdrop.removeEventListener('click', closeFabMenu);
+                document.removeEventListener('keydown', handleEscapeKey);
+            }
+        }
+
+        function closeFabMenu() {
+            fabMain.classList.remove('active');
+            fabMenu.classList.remove('active');
+            backdrop.classList.remove('active');
+            fabMain.setAttribute('aria-expanded', 'false');
+            backdrop.removeEventListener('click', closeFabMenu);
+            document.removeEventListener('keydown', handleEscapeKey);
+        }
+
+        function handleEscapeKey(e) {
+            if (e.key === 'Escape') {
+                closeFabMenu();
+            }
+        }
+
+        // Event listeners
+        fabMain.addEventListener('click', function(e) {
+            e.stopPropagation();
+            toggleFabMenu();
+        });
+
+        // Cerrar al hacer click fuera
+        document.addEventListener('click', function(e) {
+            if (!fabContainer.contains(e.target) && fabMain.classList.contains('active')) {
+                closeFabMenu();
+            }
+        });
+
+        // Cerrar al hacer click en un item del menú
+        const fabItems = document.querySelectorAll('.fab-item');
+        fabItems.forEach(item => {
+            item.addEventListener('click', function() {
+                // Pequeño delay para permitir la navegación
+                setTimeout(closeFabMenu, 100);
+            });
+        });
+
+        // Animación de entrada del FAB al cargar la página
+        window.addEventListener('load', function() {
+            fabContainer.style.opacity = '0';
+            fabContainer.style.transform = 'translateY(20px)';
+            fabContainer.style.transition = 'all 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
+
+            setTimeout(() => {
+                fabContainer.style.opacity = '1';
+                fabContainer.style.transform = 'translateY(0)';
+            }, 1000);
+        });
+    </script>
+
+</body>
+</html>
